@@ -1,2 +1,2 @@
 # Upcoming Project
-Personal AI financial assistant for myself.
+Personal AI wealth manager
